@@ -1,0 +1,56 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "email": "john.doe@company.com",
+      "position": "Software Engineer",
+      "department": "Engineering",
+      "phone": "+1234567890",
+      "hireDate": "2023-01-15",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "1769971436659",
+      "name": "alaa",
+      "email": "alaa.alsabbahh@gmail.com",
+      "position": "front end ",
+      "department": "UI / UX ",
+      "phone": "0797710904",
+      "hireDate": "2026-02-26",
+      "createdAt": "2026-02-01T18:43:56.659Z"
+    }
+  ],
+  "checkIns": [
+    {
+      "id": "1769971370758",
+      "employeeId": "1",
+      "type": "checkin",
+      "timestamp": "2026-02-01T18:42:50.758Z"
+    },
+    {
+      "id": "1769971451987",
+      "employeeId": "1769971436659",
+      "type": "checkin",
+      "timestamp": "2026-02-01T18:44:11.987Z"
+    },
+    {
+      "id": "1769971456767",
+      "employeeId": "1769971436659",
+      "type": "checkout",
+      "timestamp": "2026-02-01T18:44:16.767Z"
+    }
+  ],
+  "leaves": [
+    {
+      "id": "1769971389079",
+      "employeeId": "1",
+      "type": "sick",
+      "startDate": "2026-02-10",
+      "endDate": "2026-02-26",
+      "reason": "Reason",
+      "createdAt": "2026-02-01T18:43:09.079Z",
+      "status": "approved"
+    }
+  ]
+}
